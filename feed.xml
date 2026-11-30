@@ -5,9 +5,118 @@
   <link rel="self" type="application/atom+xml" href="https://nehem.dev/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://nehem.dev/writing/"/>
   <id>https://nehem.dev/writing/</id>
-  <updated>2026-11-26T00:00:00+10:00</updated>
+  <updated>2026-12-01T00:00:00+10:00</updated>
   <author><name>Nehemiah Jacob</name><uri>https://nehem.dev/</uri></author>
   <icon>https://nehem.dev/favicon-192.png</icon>
+  <entry>
+    <title>The Paradox of P versus NP</title>
+    <link rel="alternate" type="text/html" href="https://nehem.dev/bf8231.html"/>
+    <id>https://nehem.dev/bf8231.html</id>
+    <published>2026-12-01T00:00:00+10:00</published>
+    <updated>2026-12-01T00:00:00+10:00</updated>
+    <author><name>Nehemiah Jacob</name><uri>https://nehem.dev/</uri></author>
+    <summary>P versus NP asks if finding a solution is harder than verifying one. The same gap explains why founders won't delegate and why AI agents make verification the bottleneck.</summary>
+    <category term="Software Engineering"/><category term="AI"/><category term="Leadership"/><category term="Computer Science"/>
+    <content type="html">&lt;p&gt;There's a fascinating unsolved problem in computer science called P versus NP.&lt;/p&gt;
+&lt;p&gt;I first met it the way most of us did, as a slightly intimidating chapter in a textbook, full of Turing machines and polynomials. I filed it away as something for theorists. It took me years to notice that the question underneath it is one I bump into almost every week, in code reviews, in planning meetings, and lately in every conversation about AI agents.&lt;/p&gt;
+&lt;p&gt;At its heart is a deceptively simple question:&lt;/p&gt;
+&lt;p&gt;Is finding a solution fundamentally harder than verifying that a proposed solution is correct?&lt;/p&gt;
+&lt;p&gt;That's it. Strip away the notation and that is the whole thing. And the more I sit with it, the more I think it's one of the most practical questions a working engineer, or anyone running a team, can ask.&lt;/p&gt;
+&lt;figure class="fig"&gt;&lt;img src="https://nehem.dev/media/bf8231/hero.svg" alt="A pencil drawing split in two. On the left, labelled finding, a tangled maze with a small figure inside it, a long wandering dashed path and a clock showing hours. On the right, labelled checking, the same maze with one clean path already drawn through it, a magnifying glass over it, a tick and a clock showing seconds." width="960" height="600" loading="lazy" decoding="async"&gt;&lt;figcaption&gt;Finding a path and checking a path are two different jobs.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h2&gt;A Puzzle on the Kitchen Table&lt;/h2&gt;
+&lt;p&gt;Consider a Sudoku puzzle.&lt;/p&gt;
+&lt;p&gt;Solving it might take minutes, hours or even longer. You pencil in candidates. You make a guess, follow it for a while, and discover three moves later that it was wrong. You rub things out. A hard one can sit on the kitchen table for a whole afternoon.&lt;/p&gt;
+&lt;p&gt;But give someone a completed Sudoku, and they can verify whether it's correct in seconds.&lt;/p&gt;
+&lt;p&gt;They don't need to know how you solved it. They don't need your clever trick with the pairs. They just run down each row, each column and each box, and check that every digit appears once. It's tedious, but it's mechanical, and it's fast.&lt;/p&gt;
+&lt;p&gt;Finding the answer and checking the answer are two very different computational challenges.&lt;/p&gt;
+&lt;p&gt;What I find lovely about the Sudoku example is that it isn't just a metaphor. If you generalise Sudoku to bigger and bigger grids, it belongs to exactly the family of problems this question is about. The kitchen-table puzzle and the famous open problem are close relatives.&lt;/p&gt;
+&lt;figure class="fig"&gt;&lt;img src="https://nehem.dev/media/bf8231/sudoku.svg" alt="Two drawings of the same Sudoku grid. On the left, labelled solving, the grid is half filled with pencil marks, rubbed-out guesses and question marks, with a note saying try, backtrack, try again. On the right, labelled checking, the grid is complete and three highlighted strips show one row, one column and one box being checked, each with a small tick." width="960" height="600" loading="lazy" decoding="async"&gt;&lt;figcaption&gt;Solving means searching. Checking means reading.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h2&gt;What P and NP Actually Mean&lt;/h2&gt;
+&lt;p&gt;In computer science, P represents problems that can be solved efficiently, while NP represents problems whose proposed solutions can be verified efficiently.&lt;/p&gt;
+&lt;p&gt;"Efficiently" has a precise meaning here. It means the work grows at a polynomial rate as the problem gets bigger, rather than exploding exponentially. Sorting a list is in P. So is finding the shortest route on a map. As the input grows, the effort grows, but it grows politely.&lt;/p&gt;
+&lt;p&gt;NP is the bigger tent. A problem is in NP if, when someone hands you a candidate answer, you can check it efficiently. Every problem in P is also in NP, because if you can solve something quickly you can certainly check an answer quickly: just solve it yourself and compare.&lt;/p&gt;
+&lt;p&gt;The open question is whether the reverse is true. If every answer can be checked quickly, can every answer also be found quickly? Is P equal to NP?&lt;/p&gt;
+&lt;p&gt;In the early 1970s, Stephen Cook and, independently, Leonid Levin showed something remarkable. Certain problems in NP are as hard as anything in NP. If you could solve one of them efficiently, you could solve all of them efficiently. These became known as NP-complete problems, and over the following years people found them everywhere: in scheduling, routing, packing, circuit design, and yes, in generalised Sudoku.&lt;/p&gt;
+&lt;p&gt;Whether P = NP remains one of the biggest unanswered questions in mathematics and computer science.&lt;/p&gt;
+&lt;p&gt;It's important enough that the Clay Mathematics Institute made it one of its seven Millennium Prize Problems in 2000, with a million dollars for a correct proof either way. Over a quarter of a century later, nobody has claimed it.&lt;/p&gt;
+&lt;p&gt;Most researchers suspect that P is not equal to NP, and that some problems really are fundamentally harder to solve than to check. But suspecting isn't proving, and the question is still open.&lt;/p&gt;
+&lt;h2&gt;The Cheap Side of the Gap&lt;/h2&gt;
+&lt;p&gt;Historically, for many computationally difficult problems, finding a solution has been the expensive part. Verifying a proposed solution can be dramatically cheaper.&lt;/p&gt;
+&lt;p&gt;That asymmetry quietly runs a lot of the modern world. Much of cryptography leans on the belief that some things are easy to check and very hard to find. A password is easy to verify against its hash and hard to recover from it. A signature is easy to verify and hard to forge.&lt;/p&gt;
+&lt;p&gt;We've built a great deal of trust on the idea that checking is cheap.&lt;/p&gt;
+&lt;p&gt;And this got me thinking about something beyond mathematics.&lt;/p&gt;
+&lt;p&gt;Are we making the same mistake in the way we run businesses?&lt;/p&gt;
+&lt;h2&gt;The Founder Who Won't Let Go&lt;/h2&gt;
+&lt;p&gt;Consider an entrepreneur who refuses to delegate.&lt;/p&gt;
+&lt;p&gt;I've worked with a few. Some of them are brilliant. And I've had the same instinct myself, on smaller things, more often than I'd like to admit.&lt;/p&gt;
+&lt;p&gt;Their argument is familiar:&lt;/p&gt;
+&lt;p&gt;"By the time I explain the task, train someone, review their work and correct their mistakes, I could have done it myself."&lt;/p&gt;
+&lt;p&gt;And perhaps they're right.&lt;/p&gt;
+&lt;p&gt;If you look at one task, on one Tuesday afternoon, they almost certainly are. Explaining is slow. Training is slow. The first attempt by someone new will be a bit off, and fixing it takes time. Doing it yourself is faster, today.&lt;/p&gt;
+&lt;p&gt;But only if they look at one task in isolation.&lt;/p&gt;
+&lt;p&gt;The trouble is that the task comes back. Next week, and the week after, and every month for years. Every time, the founder pays the full cost again, because nothing about the way the work is done has changed. All of the knowledge still lives in one head.&lt;/p&gt;
+&lt;p&gt;The problem is that they are optimising for the cost of execution rather than the cost of verification.&lt;/p&gt;
+&lt;p&gt;They are trying to solve every puzzle themselves, because they've never made it cheap to check someone else's solution.&lt;/p&gt;
+&lt;figure class="fig"&gt;&lt;img src="https://nehem.dev/media/bf8231/delegation.svg" alt="A pencil chart with tasks along the bottom and time up the side. A coral line labelled doing it yourself rises steadily in a straight line, the same cost paid every time. An indigo line labelled building a way to check starts higher, with a hump marked explain, train and review, then flattens out and runs well below the coral line. The point where they cross is circled and labelled one task looks cheaper, many tasks don't." width="960" height="600" loading="lazy" decoding="async"&gt;&lt;figcaption&gt;Doing it yourself wins on the first task. Making work checkable wins on the hundredth.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h2&gt;Making the Work Checkable&lt;/h2&gt;
+&lt;p&gt;What if, instead of doing everything themselves, they invested in making the work easy to check?&lt;/p&gt;
+&lt;p&gt;It would start with a clear definition of what a good outcome looks like. Not "make the onboarding email better", but what better means, who it's for, and how you'd recognise it if you saw it. Most delegation fails right here, before any work is done, because the picture of done only exists in the founder's head.&lt;/p&gt;
+&lt;p&gt;Then come standard operating procedures. Not as bureaucracy, but as a written-down version of the steps the founder already takes without thinking. Once the steps are on paper, someone else can follow them, and more importantly, someone else can notice when they weren't followed.&lt;/p&gt;
+&lt;p&gt;Next, measurable quality criteria. If you can say what a good outcome looks like in terms you can actually measure, you no longer need taste to judge the work. You need a ruler.&lt;/p&gt;
+&lt;p&gt;After that, checkpoints and review mechanisms. Places along the way where the work is looked at, while it's still cheap to correct, rather than discovering at the very end that it went sideways on day one.&lt;/p&gt;
+&lt;p&gt;And finally, systems that automatically flag exceptions. Most work, most of the time, is fine. The skill is in noticing the small part that isn't, without having to read every single thing.&lt;/p&gt;
+&lt;p&gt;Suddenly, delegation becomes much easier.&lt;/p&gt;
+&lt;p&gt;The objective isn't to make everyone execute exactly like the founder.&lt;/p&gt;
+&lt;p&gt;That's the trap a lot of us fall into. We want people to do the work the way we would have done it. But the way doesn't matter nearly as much as the result. The Sudoku checker doesn't care which technique you used.&lt;/p&gt;
+&lt;p&gt;It's to make the output easy to verify without the founder having to be involved in every step.&lt;/p&gt;
+&lt;p&gt;You don't scale by becoming better at doing everything. You scale by making the work easier to verify.&lt;/p&gt;
+&lt;p&gt;I keep coming back to that line, because it reframes the founder's job. The job isn't to be the best solver in the building. It's to be the person who designed how solutions get checked.&lt;/p&gt;
+&lt;h2&gt;The Relationship Turns Upside Down&lt;/h2&gt;
+&lt;p&gt;But here's where things get even more interesting.&lt;/p&gt;
+&lt;p&gt;We're now entering an era where this relationship is being turned upside down.&lt;/p&gt;
+&lt;p&gt;Look at AI coding agents.&lt;/p&gt;
+&lt;p&gt;A developer can ask an AI agent to generate thousands of lines of code, build features, write documentation and even produce entire applications.&lt;/p&gt;
+&lt;p&gt;I do this every day now. I describe a change, an agent goes off and writes it, and a few minutes later there's a diff waiting for me. Sometimes several diffs, from several agents, at the same time.&lt;/p&gt;
+&lt;p&gt;The generation of solutions is becoming incredibly fast.&lt;/p&gt;
+&lt;p&gt;But can we trust what was generated?&lt;/p&gt;
+&lt;p&gt;Does the code work? Does it handle edge cases? Is it secure? Does it break something else? Does it actually solve the intended problem?&lt;/p&gt;
+&lt;p&gt;None of those questions get easier because the code arrived quickly. If anything, they get harder, because there's more of it and I didn't write any of it. I don't have the memory of having made each decision. I have to reconstruct the reasoning from the result.&lt;/p&gt;
+&lt;p&gt;Suddenly, generating the solution is no longer necessarily the slowest part.&lt;/p&gt;
+&lt;p&gt;Verification is becoming the bottleneck.&lt;/p&gt;
+&lt;figure class="fig"&gt;&lt;img src="https://nehem.dev/media/bf8231/funnel.svg" alt="A pencil drawing of a funnel. At the wide top, many small boxes labelled code, features, docs and apps pour in from three little agent figures, with a label saying generation, fast and plentiful. At the narrow neck sits one person with a magnifying glass, labelled one human reviewing. Below the neck, only a thin trickle of boxes with ticks comes out, labelled shipped with confidence." width="960" height="640" loading="lazy" decoding="async"&gt;&lt;figcaption&gt;We sped up the top of the funnel. The neck is still one person wide.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h2&gt;Why the Bottleneck Moved&lt;/h2&gt;
+&lt;p&gt;And there's an interesting reason for this.&lt;/p&gt;
+&lt;p&gt;The machine is doing the solving. The human is still doing much of the verifying.&lt;/p&gt;
+&lt;p&gt;We have accelerated execution without proportionally accelerating validation.&lt;/p&gt;
+&lt;p&gt;In P versus NP terms, we were always told that checking is the cheap side. And for a Sudoku, it is. But checking code isn't like checking a Sudoku. There's no simple rule that says every digit appears once. "Is this correct?" for software depends on intent, context, the rest of the system and a hundred edge cases nobody wrote down.&lt;/p&gt;
+&lt;p&gt;So checking code has always been expensive. We just didn't notice as much, because writing it was even more expensive. The author did a lot of the checking in their head while they typed. Writing and verifying were tangled together.&lt;/p&gt;
+&lt;p&gt;Agents untangle them. The writing gets almost free, and the checking is left standing on its own, fully visible, and fully on our plate.&lt;/p&gt;
+&lt;p&gt;I wrote about the review queue side of this recently in &lt;a href="https://nehem.dev/f06970.html"&gt;Writing code is no longer the bottleneck&lt;/a&gt;. I don't think it's a reason to be gloomy about agents. I like working this way. But it does mean the question we should be asking has changed.&lt;/p&gt;
+&lt;h2&gt;Engineering the Check&lt;/h2&gt;
+&lt;p&gt;The answer isn't simply to hire more people to review more output.&lt;/p&gt;
+&lt;p&gt;That just recreates the founder's problem at a larger scale. A team of reviewers reading every line is the same as a founder doing every task. It doesn't grow with the work.&lt;/p&gt;
+&lt;p&gt;It's to make verification itself a problem we engineer solutions for.&lt;/p&gt;
+&lt;p&gt;Automated testing. Continuous integration. Independent evaluations. Security checks. Quality gates. Monitoring. Exception-based human reviews.&lt;/p&gt;
+&lt;p&gt;None of those are new. Most teams have some of them. What's new is how central they've become. When a person wrote every line, tests were a safety net. When an agent writes most of the lines, tests are the specification. It's one reason I've come to favour &lt;a href="https://nehem.dev/d5d0f8.html"&gt;testing what the system does rather than how it does it&lt;/a&gt;. They're the clearest way we have to tell the machine, and ourselves, what correct means.&lt;/p&gt;
+&lt;p&gt;I find it helpful to think of these as layers. Tests catch the obvious breakage. Continuous integration makes sure nothing merges without passing them. Evaluations check whether the thing actually does what we wanted, not just whether it runs. Security checks look for the classes of mistake that humans and machines both make. Quality gates stop the line when something looks wrong. Monitoring keeps watching after it ships. And at the end, a human looks closely at the small number of things the layers above couldn't settle.&lt;/p&gt;
+&lt;p&gt;In other words, we need to move verification from being a manual activity to becoming a system of its own.&lt;/p&gt;
+&lt;figure class="fig"&gt;&lt;img src="https://nehem.dev/media/bf8231/layers.svg" alt="A pencil drawing of a stack of horizontal layers, like sieves, with a stream of generated changes falling in from the top. The layers are labelled automated tests, continuous integration, independent evaluations, security checks, quality gates and monitoring. Most changes pass straight through with small ticks. A few are caught and set aside, and only those flagged items reach a person at the bottom, labelled human review, for exceptions only." width="960" height="700" loading="lazy" decoding="async"&gt;&lt;figcaption&gt;Let the system do the routine checking. Save human attention for the exceptions.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;That last layer matters. The goal isn't to remove the human. It's to spend human attention where it counts. The founder doesn't stop caring about quality. They stop reading everything, and start reading the things the system flagged.&lt;/p&gt;
+&lt;h2&gt;Beyond Software&lt;/h2&gt;
+&lt;p&gt;And I think this principle extends well beyond software and AI.&lt;/p&gt;
+&lt;p&gt;A good hospital doesn't rely on one senior doctor checking every chart. A good kitchen doesn't rely on the head chef tasting every plate from scratch. They have routines, standards and checkpoints, so the senior person's judgement goes where it's needed most.&lt;/p&gt;
+&lt;p&gt;Whether you're running a company, managing a team, building a product or working with autonomous agents, perhaps the real question we should be asking is:&lt;/p&gt;
+&lt;p&gt;Are we spending too much effort solving problems and too little effort designing ways to verify their solutions?&lt;/p&gt;
+&lt;p&gt;I've noticed it in myself. When something goes wrong, my first instinct is still to roll up my sleeves and fix it. That feels productive. It rarely occurs to me, in the moment, to ask how I'd have known sooner, or how someone else could have caught it without me.&lt;/p&gt;
+&lt;p&gt;But that second question is the one that compounds. A fix solves one problem. A better way of checking solves every future instance of it.&lt;/p&gt;
+&lt;h2&gt;The Advantage of the Verifier&lt;/h2&gt;
+&lt;p&gt;Mathematicians may never settle whether P equals NP. It might stay open for another fifty years. But you don't need the proof to take the lesson.&lt;/p&gt;
+&lt;p&gt;The gap between finding and checking is real in our daily work, and it's moving. For a long time, the expensive part of building software was producing it. That's getting cheaper by the month. The expensive part now is knowing whether what was produced is any good.&lt;/p&gt;
+&lt;p&gt;The future advantage might not belong to those who can produce the most solutions.&lt;/p&gt;
+&lt;p&gt;It might belong to those who can verify them most efficiently.&lt;/p&gt;
+&lt;p&gt;The teams that do well with agents, I suspect, will be the ones who treat their test suites, their evaluations and their review processes as first-class products. The founders who scale will be the ones who make good work recognisable without them in the room.&lt;/p&gt;
+&lt;p&gt;And perhaps that's the most practical lesson we can take away from the P versus NP paradox.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>The Quiet Rearrangement of a Developer's Day</title>
     <link rel="alternate" type="text/html" href="https://nehem.dev/6dc072.html"/>

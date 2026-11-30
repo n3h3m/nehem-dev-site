@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Paradox of P versus NP — Nehemiah Jacob</title>
+<meta name="description" content="P versus NP asks if finding a solution is harder than verifying one. The same gap explains why founders won&#39;t delegate and why AI agents make verification the bottleneck.">
+<meta name="author" content="Nehemiah Jacob">
+<meta name="robots" content="index, follow, max-image-preview:large"><link rel="canonical" href="https://nehem.dev/bf8231.html">
+<link rel="alternate" hreflang="en-AU" href="https://nehem.dev/bf8231.html">
+<link rel="alternate" hreflang="x-default" href="https://nehem.dev/bf8231.html"><link rel="alternate" type="application/atom+xml" title="nehem.dev — Writing by Nehemiah Jacob" href="/feed.xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest"><meta property="og:type" content="article">
+<meta property="og:site_name" content="nehem.dev">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="The Paradox of P versus NP">
+<meta property="og:description" content="P versus NP asks if finding a solution is harder than verifying one. The same gap explains why founders won&#39;t delegate and why AI agents make verification the bottleneck.">
+<meta property="og:url" content="https://nehem.dev/bf8231.html">
+<meta property="og:image" content="https://nehem.dev/og/bf8231.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Paradox of P versus NP — an essay by Nehemiah Jacob on nehem.dev"><meta property="article:published_time" content="2026-12-01"><meta property="article:modified_time" content="2026-12-01"><meta property="article:author" content="https://nehem.dev/"><meta property="article:tag" content="Software Engineering"><meta property="article:tag" content="AI"><meta property="article:tag" content="Leadership"><meta property="article:tag" content="Computer Science"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Paradox of P versus NP">
+<meta name="twitter:description" content="P versus NP asks if finding a solution is harder than verifying one. The same gap explains why founders won&#39;t delegate and why AI agents make verification the bottleneck.">
+<meta name="twitter:image" content="https://nehem.dev/og/bf8231.png">
+<meta name="twitter:image:alt" content="The Paradox of P versus NP — an essay by Nehemiah Jacob on nehem.dev">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://nehem.dev/bf8231.html#article","headline":"The Paradox of P versus NP","description":"P versus NP asks if finding a solution is harder than verifying one. The same gap explains why founders won't delegate and why AI agents make verification the bottleneck.","image":{"@type":"ImageObject","url":"https://nehem.dev/og/bf8231.png","width":1200,"height":630},"datePublished":"2026-12-01","dateModified":"2026-12-01","author":{"@type":"Person","@id":"https://nehem.dev/#person","name":"Nehemiah Jacob","url":"https://nehem.dev/"},"publisher":{"@id":"https://nehem.dev/#person"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://nehem.dev/bf8231.html"},"isPartOf":{"@id":"https://nehem.dev/writing/#blog"},"url":"https://nehem.dev/bf8231.html","inLanguage":"en-AU","keywords":["Software Engineering","AI","Leadership","Computer Science"],"wordCount":2393,"timeRequired":"PT11M"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://nehem.dev/"},{"@type":"ListItem","position":2,"name":"Writing","item":"https://nehem.dev/writing/"},{"@type":"ListItem","position":3,"name":"The Paradox of P versus NP","item":"https://nehem.dev/bf8231.html"}]}]}</script>
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<script>(function(d){d.className+=' js';try{if(localStorage.getItem('theme')==='dark'){d.setAttribute('data-theme','dark');document.querySelector('meta[name=theme-color]').content='#101114';document.querySelector('meta[name=color-scheme]').content='dark';}}catch(e){}})(document.documentElement);</script>
+<link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=60c47656">
+<script>if(window.IntersectionObserver&&matchMedia('(prefers-reduced-motion: no-preference)').matches)document.documentElement.className+=' fx';</script>
+</head>
+<body class="post" style="--fab:url(/fabric.svg?v=4ca02211);--fab-m:url(/fabric-m.svg?v=e928d64e);--fab-d:url(/fabric-dark.svg?v=2693ce61);--fab-dm:url(/fabric-m-dark.svg?v=4da61d1d)">
+<div class="fabric" aria-hidden="true" data-fab='{"d":{"W":1440,"H":1800,"C":0.62,"nz":30,"gx":205,"off":2.5,"sx":20,"sz":24,"swell":44,"shear":14,"wave":[0,6,120,700],"wells":[[1215,330,150,128,"#3b36b8"],[210,1060,125,104,"#e4533b"],[1330,1560,85,68,"#11968a"]],"rings":[[0,215,"#11968a",0.55],[0,360,"#1a1a1a",0.2],[1,185,"#e9a321",0.6],[2,125,"#3b36b8",0.45]],"oa":[0.32,0.23,0.31,0.28,0.23,0.3,0.23,0.29,0.23,0.23,0.29,0.35,0.24,0.26,0.32,0.37,0.31,0.28,0.38,0.23,0.36,0.27,0.24,0.24,0.27,0.35,0.25,0.31,0.32,0.28],"ov":[0.16,0.18,0.23,0.2,0.19,0.22,0.2,0.19]},"m":{"W":390,"H":1000,"C":0.62,"nz":17,"gx":120,"off":15.0,"sx":10,"sz":14,"swell":22,"shear":6,"wave":[0,3,70,360],"wells":[[338,250,72,62,"#3b36b8"],[52,760,62,52,"#e4533b"]],"rings":[[0,112,"#11968a",0.5],[1,96,"#e9a321",0.55]],"oa":[0.21,0.16,0.2,0.18,0.16,0.2,0.15,0.19,0.16,0.16,0.19,0.22,0.16,0.17,0.21,0.24,0.2],"ov":[0.11,0.16,0.12,0.11]}}'><div class="fab-move"><div class="fab-sheet"><svg class="fab-pulse fab-pulse-d" aria-hidden="true" focusable="false" viewBox="0 0 1440 5400" preserveAspectRatio="xMidYMin slice" fill="none" stroke-width="1">
+<ellipse class="pl p0" cx="1215" cy="383.5" rx="200" ry="124" stroke="#1a1a1a"/>
+<ellipse class="pl p1" cx="210" cy="1081.7" rx="170" ry="105.4" stroke="#1a1a1a"/>
+<ellipse class="pl p2" cx="1330" cy="1586.1" rx="110" ry="68.2" stroke="#1a1a1a"/>
+<ellipse class="pl p0" cx="1215" cy="2183.5" rx="200" ry="124" stroke="#1a1a1a"/>
+<ellipse class="pl p1" cx="210" cy="2881.7" rx="170" ry="105.4" stroke="#1a1a1a"/>
+<ellipse class="pl p2" cx="1330" cy="3386.1" rx="110" ry="68.2" stroke="#1a1a1a"/>
+<ellipse class="pl p0" cx="1215" cy="3983.5" rx="200" ry="124" stroke="#1a1a1a"/>
+<ellipse class="pl p1" cx="210" cy="4681.7" rx="170" ry="105.4" stroke="#1a1a1a"/>
+<ellipse class="pl p2" cx="1330" cy="5186.1" rx="110" ry="68.2" stroke="#1a1a1a"/>
+</svg>
+<svg class="fab-pulse fab-pulse-m" aria-hidden="true" focusable="false" viewBox="0 0 390 3000" preserveAspectRatio="xMidYMin slice" fill="none" stroke-width="1">
+<ellipse class="pl p0" cx="338" cy="254.9" rx="90" ry="55.8" stroke="#1a1a1a"/>
+<ellipse class="pl p1" cx="52" cy="782.9" rx="80" ry="49.6" stroke="#1a1a1a"/>
+<ellipse class="pl p0" cx="338" cy="1254.9" rx="90" ry="55.8" stroke="#1a1a1a"/>
+<ellipse class="pl p1" cx="52" cy="1782.9" rx="80" ry="49.6" stroke="#1a1a1a"/>
+<ellipse class="pl p0" cx="338" cy="2254.9" rx="90" ry="55.8" stroke="#1a1a1a"/>
+<ellipse class="pl p1" cx="52" cy="2782.9" rx="80" ry="49.6" stroke="#1a1a1a"/>
+</svg>
+</div></div></div>
+<div class="selvedge" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <div class="nav-l">
+      <a class="brand" href="/" aria-label="Nehemiah Jacob, home">NJ</a>
+      <button type="button" class="theme-toggle" aria-pressed="false" aria-label="Dark theme" title="Switch to dark theme">
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19.5 14.6A8 8 0 0 1 9.4 4.5a8 8 0 1 0 10.1 10.1Z"/><path d="M16.2 4.2v2.6M14.9 5.5h2.6" stroke-width="1"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M5.4 18.6 7 17M17 7l1.6-1.6"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Main">
+      <a href="/#about" class="secondary">About</a>
+      <a href="/#experience" class="secondary">Experience</a>
+      <a href="/writing/" aria-current="page">Writing</a>
+      <a href="/subscribe/" class="secondary">Subscribe</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap main">
+<div class="progress" aria-hidden="true"></div>
+<article class="article">
+  <header class="page-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/writing/">Writing</a></li></ol></nav>
+    <h1 class="display">The Paradox of P versus NP</h1>
+<p class="dek">Finding a solution and checking one are very different kinds of work. We spent decades making the finding cheap. Now the checking is where the time goes.</p>  </header>
+  <div class="sec post-body">
+    <aside class="post-meta" aria-label="Post details">
+      <p><time datetime="2026-12-01">1 Dec 2026</time></p>
+      <p>11 min read</p>
+<ul class="tags" aria-label="Tags"><li>Software Engineering</li><li>AI</li><li>Leadership</li><li>Computer Science</li></ul>    </aside>
+    <div class="prose">
+<p>There's a fascinating unsolved problem in computer science called P versus NP.</p>
+<p>I first met it the way most of us did, as a slightly intimidating chapter in a textbook, full of Turing machines and polynomials. I filed it away as something for theorists. It took me years to notice that the question underneath it is one I bump into almost every week, in code reviews, in planning meetings, and lately in every conversation about AI agents.</p>
+<p>At its heart is a deceptively simple question:</p>
+<p>Is finding a solution fundamentally harder than verifying that a proposed solution is correct?</p>
+<p>That's it. Strip away the notation and that is the whole thing. And the more I sit with it, the more I think it's one of the most practical questions a working engineer, or anyone running a team, can ask.</p>
+<figure class="fig"><img src="/media/bf8231/hero.svg" alt="A pencil drawing split in two. On the left, labelled finding, a tangled maze with a small figure inside it, a long wandering dashed path and a clock showing hours. On the right, labelled checking, the same maze with one clean path already drawn through it, a magnifying glass over it, a tick and a clock showing seconds." width="960" height="600" loading="lazy" decoding="async"><figcaption>Finding a path and checking a path are two different jobs.</figcaption></figure>
+<h2>A Puzzle on the Kitchen Table</h2>
+<p>Consider a Sudoku puzzle.</p>
+<p>Solving it might take minutes, hours or even longer. You pencil in candidates. You make a guess, follow it for a while, and discover three moves later that it was wrong. You rub things out. A hard one can sit on the kitchen table for a whole afternoon.</p>
+<p>But give someone a completed Sudoku, and they can verify whether it's correct in seconds.</p>
+<p>They don't need to know how you solved it. They don't need your clever trick with the pairs. They just run down each row, each column and each box, and check that every digit appears once. It's tedious, but it's mechanical, and it's fast.</p>
+<p>Finding the answer and checking the answer are two very different computational challenges.</p>
+<p>What I find lovely about the Sudoku example is that it isn't just a metaphor. If you generalise Sudoku to bigger and bigger grids, it belongs to exactly the family of problems this question is about. The kitchen-table puzzle and the famous open problem are close relatives.</p>
+<figure class="fig"><img src="/media/bf8231/sudoku.svg" alt="Two drawings of the same Sudoku grid. On the left, labelled solving, the grid is half filled with pencil marks, rubbed-out guesses and question marks, with a note saying try, backtrack, try again. On the right, labelled checking, the grid is complete and three highlighted strips show one row, one column and one box being checked, each with a small tick." width="960" height="600" loading="lazy" decoding="async"><figcaption>Solving means searching. Checking means reading.</figcaption></figure>
+<h2>What P and NP Actually Mean</h2>
+<p>In computer science, P represents problems that can be solved efficiently, while NP represents problems whose proposed solutions can be verified efficiently.</p>
+<p>"Efficiently" has a precise meaning here. It means the work grows at a polynomial rate as the problem gets bigger, rather than exploding exponentially. Sorting a list is in P. So is finding the shortest route on a map. As the input grows, the effort grows, but it grows politely.</p>
+<p>NP is the bigger tent. A problem is in NP if, when someone hands you a candidate answer, you can check it efficiently. Every problem in P is also in NP, because if you can solve something quickly you can certainly check an answer quickly: just solve it yourself and compare.</p>
+<p>The open question is whether the reverse is true. If every answer can be checked quickly, can every answer also be found quickly? Is P equal to NP?</p>
+<p>In the early 1970s, Stephen Cook and, independently, Leonid Levin showed something remarkable. Certain problems in NP are as hard as anything in NP. If you could solve one of them efficiently, you could solve all of them efficiently. These became known as NP-complete problems, and over the following years people found them everywhere: in scheduling, routing, packing, circuit design, and yes, in generalised Sudoku.</p>
+<p>Whether P = NP remains one of the biggest unanswered questions in mathematics and computer science.</p>
+<p>It's important enough that the Clay Mathematics Institute made it one of its seven Millennium Prize Problems in 2000, with a million dollars for a correct proof either way. Over a quarter of a century later, nobody has claimed it.</p>
+<p>Most researchers suspect that P is not equal to NP, and that some problems really are fundamentally harder to solve than to check. But suspecting isn't proving, and the question is still open.</p>
+<h2>The Cheap Side of the Gap</h2>
+<p>Historically, for many computationally difficult problems, finding a solution has been the expensive part. Verifying a proposed solution can be dramatically cheaper.</p>
+<p>That asymmetry quietly runs a lot of the modern world. Much of cryptography leans on the belief that some things are easy to check and very hard to find. A password is easy to verify against its hash and hard to recover from it. A signature is easy to verify and hard to forge.</p>
+<p>We've built a great deal of trust on the idea that checking is cheap.</p>
+<p>And this got me thinking about something beyond mathematics.</p>
+<p>Are we making the same mistake in the way we run businesses?</p>
+<h2>The Founder Who Won't Let Go</h2>
+<p>Consider an entrepreneur who refuses to delegate.</p>
+<p>I've worked with a few. Some of them are brilliant. And I've had the same instinct myself, on smaller things, more often than I'd like to admit.</p>
+<p>Their argument is familiar:</p>
+<p>"By the time I explain the task, train someone, review their work and correct their mistakes, I could have done it myself."</p>
+<p>And perhaps they're right.</p>
+<p>If you look at one task, on one Tuesday afternoon, they almost certainly are. Explaining is slow. Training is slow. The first attempt by someone new will be a bit off, and fixing it takes time. Doing it yourself is faster, today.</p>
+<p>But only if they look at one task in isolation.</p>
+<p>The trouble is that the task comes back. Next week, and the week after, and every month for years. Every time, the founder pays the full cost again, because nothing about the way the work is done has changed. All of the knowledge still lives in one head.</p>
+<p>The problem is that they are optimising for the cost of execution rather than the cost of verification.</p>
+<p>They are trying to solve every puzzle themselves, because they've never made it cheap to check someone else's solution.</p>
+<figure class="fig"><img src="/media/bf8231/delegation.svg" alt="A pencil chart with tasks along the bottom and time up the side. A coral line labelled doing it yourself rises steadily in a straight line, the same cost paid every time. An indigo line labelled building a way to check starts higher, with a hump marked explain, train and review, then flattens out and runs well below the coral line. The point where they cross is circled and labelled one task looks cheaper, many tasks don't." width="960" height="600" loading="lazy" decoding="async"><figcaption>Doing it yourself wins on the first task. Making work checkable wins on the hundredth.</figcaption></figure>
+<h2>Making the Work Checkable</h2>
+<p>What if, instead of doing everything themselves, they invested in making the work easy to check?</p>
+<p>It would start with a clear definition of what a good outcome looks like. Not "make the onboarding email better", but what better means, who it's for, and how you'd recognise it if you saw it. Most delegation fails right here, before any work is done, because the picture of done only exists in the founder's head.</p>
+<p>Then come standard operating procedures. Not as bureaucracy, but as a written-down version of the steps the founder already takes without thinking. Once the steps are on paper, someone else can follow them, and more importantly, someone else can notice when they weren't followed.</p>
+<p>Next, measurable quality criteria. If you can say what a good outcome looks like in terms you can actually measure, you no longer need taste to judge the work. You need a ruler.</p>
+<p>After that, checkpoints and review mechanisms. Places along the way where the work is looked at, while it's still cheap to correct, rather than discovering at the very end that it went sideways on day one.</p>
+<p>And finally, systems that automatically flag exceptions. Most work, most of the time, is fine. The skill is in noticing the small part that isn't, without having to read every single thing.</p>
+<p>Suddenly, delegation becomes much easier.</p>
+<p>The objective isn't to make everyone execute exactly like the founder.</p>
+<p>That's the trap a lot of us fall into. We want people to do the work the way we would have done it. But the way doesn't matter nearly as much as the result. The Sudoku checker doesn't care which technique you used.</p>
+<p>It's to make the output easy to verify without the founder having to be involved in every step.</p>
+<p>You don't scale by becoming better at doing everything. You scale by making the work easier to verify.</p>
+<p>I keep coming back to that line, because it reframes the founder's job. The job isn't to be the best solver in the building. It's to be the person who designed how solutions get checked.</p>
+<h2>The Relationship Turns Upside Down</h2>
+<p>But here's where things get even more interesting.</p>
+<p>We're now entering an era where this relationship is being turned upside down.</p>
+<p>Look at AI coding agents.</p>
+<p>A developer can ask an AI agent to generate thousands of lines of code, build features, write documentation and even produce entire applications.</p>
+<p>I do this every day now. I describe a change, an agent goes off and writes it, and a few minutes later there's a diff waiting for me. Sometimes several diffs, from several agents, at the same time.</p>
+<p>The generation of solutions is becoming incredibly fast.</p>
+<p>But can we trust what was generated?</p>
+<p>Does the code work? Does it handle edge cases? Is it secure? Does it break something else? Does it actually solve the intended problem?</p>
+<p>None of those questions get easier because the code arrived quickly. If anything, they get harder, because there's more of it and I didn't write any of it. I don't have the memory of having made each decision. I have to reconstruct the reasoning from the result.</p>
+<p>Suddenly, generating the solution is no longer necessarily the slowest part.</p>
+<p>Verification is becoming the bottleneck.</p>
+<figure class="fig"><img src="/media/bf8231/funnel.svg" alt="A pencil drawing of a funnel. At the wide top, many small boxes labelled code, features, docs and apps pour in from three little agent figures, with a label saying generation, fast and plentiful. At the narrow neck sits one person with a magnifying glass, labelled one human reviewing. Below the neck, only a thin trickle of boxes with ticks comes out, labelled shipped with confidence." width="960" height="640" loading="lazy" decoding="async"><figcaption>We sped up the top of the funnel. The neck is still one person wide.</figcaption></figure>
+<h2>Why the Bottleneck Moved</h2>
+<p>And there's an interesting reason for this.</p>
+<p>The machine is doing the solving. The human is still doing much of the verifying.</p>
+<p>We have accelerated execution without proportionally accelerating validation.</p>
+<p>In P versus NP terms, we were always told that checking is the cheap side. And for a Sudoku, it is. But checking code isn't like checking a Sudoku. There's no simple rule that says every digit appears once. "Is this correct?" for software depends on intent, context, the rest of the system and a hundred edge cases nobody wrote down.</p>
+<p>So checking code has always been expensive. We just didn't notice as much, because writing it was even more expensive. The author did a lot of the checking in their head while they typed. Writing and verifying were tangled together.</p>
+<p>Agents untangle them. The writing gets almost free, and the checking is left standing on its own, fully visible, and fully on our plate.</p>
+<p>I wrote about the review queue side of this recently in <a href="https://nehem.dev/f06970.html">Writing code is no longer the bottleneck</a>. I don't think it's a reason to be gloomy about agents. I like working this way. But it does mean the question we should be asking has changed.</p>
+<h2>Engineering the Check</h2>
+<p>The answer isn't simply to hire more people to review more output.</p>
+<p>That just recreates the founder's problem at a larger scale. A team of reviewers reading every line is the same as a founder doing every task. It doesn't grow with the work.</p>
+<p>It's to make verification itself a problem we engineer solutions for.</p>
+<p>Automated testing. Continuous integration. Independent evaluations. Security checks. Quality gates. Monitoring. Exception-based human reviews.</p>
+<p>None of those are new. Most teams have some of them. What's new is how central they've become. When a person wrote every line, tests were a safety net. When an agent writes most of the lines, tests are the specification. It's one reason I've come to favour <a href="https://nehem.dev/d5d0f8.html">testing what the system does rather than how it does it</a>. They're the clearest way we have to tell the machine, and ourselves, what correct means.</p>
+<p>I find it helpful to think of these as layers. Tests catch the obvious breakage. Continuous integration makes sure nothing merges without passing them. Evaluations check whether the thing actually does what we wanted, not just whether it runs. Security checks look for the classes of mistake that humans and machines both make. Quality gates stop the line when something looks wrong. Monitoring keeps watching after it ships. And at the end, a human looks closely at the small number of things the layers above couldn't settle.</p>
+<p>In other words, we need to move verification from being a manual activity to becoming a system of its own.</p>
+<figure class="fig"><img src="/media/bf8231/layers.svg" alt="A pencil drawing of a stack of horizontal layers, like sieves, with a stream of generated changes falling in from the top. The layers are labelled automated tests, continuous integration, independent evaluations, security checks, quality gates and monitoring. Most changes pass straight through with small ticks. A few are caught and set aside, and only those flagged items reach a person at the bottom, labelled human review, for exceptions only." width="960" height="700" loading="lazy" decoding="async"><figcaption>Let the system do the routine checking. Save human attention for the exceptions.</figcaption></figure>
+<p>That last layer matters. The goal isn't to remove the human. It's to spend human attention where it counts. The founder doesn't stop caring about quality. They stop reading everything, and start reading the things the system flagged.</p>
+<h2>Beyond Software</h2>
+<p>And I think this principle extends well beyond software and AI.</p>
+<p>A good hospital doesn't rely on one senior doctor checking every chart. A good kitchen doesn't rely on the head chef tasting every plate from scratch. They have routines, standards and checkpoints, so the senior person's judgement goes where it's needed most.</p>
+<p>Whether you're running a company, managing a team, building a product or working with autonomous agents, perhaps the real question we should be asking is:</p>
+<p>Are we spending too much effort solving problems and too little effort designing ways to verify their solutions?</p>
+<p>I've noticed it in myself. When something goes wrong, my first instinct is still to roll up my sleeves and fix it. That feels productive. It rarely occurs to me, in the moment, to ask how I'd have known sooner, or how someone else could have caught it without me.</p>
+<p>But that second question is the one that compounds. A fix solves one problem. A better way of checking solves every future instance of it.</p>
+<h2>The Advantage of the Verifier</h2>
+<p>Mathematicians may never settle whether P equals NP. It might stay open for another fifty years. But you don't need the proof to take the lesson.</p>
+<p>The gap between finding and checking is real in our daily work, and it's moving. For a long time, the expensive part of building software was producing it. That's getting cheaper by the month. The expensive part now is knowing whether what was produced is any good.</p>
+<p>The future advantage might not belong to those who can produce the most solutions.</p>
+<p>It might belong to those who can verify them most efficiently.</p>
+<p>The teams that do well with agents, I suspect, will be the ones who treat their test suites, their evaluations and their review processes as first-class products. The founders who scale will be the ones who make good work recognisable without them in the room.</p>
+<p>And perhaps that's the most practical lesson we can take away from the P versus NP paradox.</p>
+      <p class="post-edit"><a href="https://github.com/n3h3m/nehem.dev/edit/master/content/posts/2026-12-01%20The%20Paradox%20of%20P%20versus%20NP/post.md" rel="nofollow noopener" aria-label="Edit this post's source on GitHub">edit</a></p>
+    </div>
+  </div>
+</article>
+
+<aside class="sec author rv" aria-label="About the author">
+  <p class="sec-label">Written by</p>
+  <div class="author-b">
+    <p class="author-name"><a href="/" rel="author">Nehemiah Jacob</a></p>
+    <p class="author-bio">Senior software developer · Python, Django &amp; AWS</p>
+    <a class="btn primary" href="/contact/">Get in touch</a>
+  </div>
+</aside>
+
+<section class="subscribe rv" aria-labelledby="sub-h">
+  <div class="sub-copy"><p class="sub-kicker">Newsletter</p><h2 id="sub-h" class="sub-h">Get new writing by email</h2></div>
+<form class="sub-form" action="https://buttondown.com/api/emails/embed-subscribe/nehem" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/nehem', 'popupwindow')">
+  <label for="bd-email">Email address</label>
+  <div class="sub-row">
+    <input type="email" name="email" id="bd-email" autocomplete="email" inputmode="email" required placeholder="you@example.com">
+    <input type="hidden" value="1" name="embed">
+    <button class="btn primary" type="submit">Subscribe</button>
+  </div>
+  <p class="sub-alt">Occasional notes on Python, Django, AWS and building software. No spam, unsubscribe anytime. Prefer a feed reader? <a href="/feed.xml">RSS</a>.</p>
+</form>
+</section>
+
+<section class="sec related rv" aria-labelledby="related-h">
+  <div class="sec-h"><h2 id="related-h">Related writing</h2></div>
+  <div class="sec-b"><ul class="posts">
+  <li><a href="/6dc072.html"><span class="t">The Quiet Rearrangement of a Developer&#39;s Day</span><span class="arr" aria-hidden="true">→</span><time datetime="2026-11-26">Nov 2026</time></a></li>
+  <li><a href="/f06970.html"><span class="t">Writing code is no longer the bottleneck</span><span class="arr" aria-hidden="true">→</span><time datetime="2026-11-25">Nov 2026</time></a></li>
+  <li><a href="/7837ff.html"><span class="t">The Best Engineers I Know Are Lazy</span><span class="arr" aria-hidden="true">→</span><time datetime="2026-11-14">Nov 2026</time></a></li>
+</ul></div>
+</section>
+
+<nav class="post-nav rv" aria-label="Older and newer posts">
+<a class="pn older" href="/6dc072.html" rel="prev"><span class="pn-label">← Older</span><span class="pn-title">The Quiet Rearrangement of a Developer&#39;s Day</span></a><span class="pn newer empty" aria-hidden="true"></span></nav>
+</main>
+<footer class="foot rv">
+  <div class="wrap">
+    <div class="tblock">
+      <div class="tb-cell tb-name"><span class="tb-k">Name</span><span class="tb-v">Nehemiah Jacob</span></div>
+      <div class="tb-cell"><span class="tb-k">Role</span><span class="tb-v">Senior Software Developer</span></div>
+      <div class="tb-cell"><span class="tb-k">Location</span><span class="tb-v">Sydney, Australia</span></div>
+      <div class="tb-cell"><span class="tb-k">Links</span><span class="tb-v"><a href="/contact/">Contact</a> · <a href="/subscribe/">Subscribe</a> · <a href="/feed.xml">RSS</a></span></div>
+      <div class="tb-cell tb-year"><span class="tb-k">©</span><span class="tb-v">2026</span></div>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var d=document.documentElement;
+  if(!/\bfx\b/.test(d.className))return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:0.08});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+  document.querySelectorAll('[data-count]').forEach(function(el){
+    var n=parseInt(el.textContent,10);if(!(n>1))return;
+    var t0=null,dur=1400;el.textContent='0';
+    function step(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/dur);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step);}
+    setTimeout(function(){requestAnimationFrame(step);},500);
+  });
+})();
+</script>
+<script>
+(function(){
+  var d=document.documentElement,b=document.querySelector('.theme-toggle');if(!b)return;
+  var tc=document.querySelector('meta[name=theme-color]'),cs=document.querySelector('meta[name=color-scheme]');
+  function set(t,save){
+    var dark=t==='dark';
+    if(dark)d.setAttribute('data-theme','dark');else d.removeAttribute('data-theme');
+    b.setAttribute('aria-pressed',dark?'true':'false');b.title=dark?'Switch to light theme':'Switch to dark theme';
+    if(tc)tc.content=dark?'#101114':'#ffffff';if(cs)cs.content=dark?'dark':'light';
+    if(save)try{localStorage.setItem('theme',dark?'dark':'light');}catch(e){}
+    document.dispatchEvent(new Event('themechange'));
+  }
+  set(d.getAttribute('data-theme')==='dark'?'dark':'light');
+  b.addEventListener('click',function(){set(d.getAttribute('data-theme')==='dark'?'light':'dark',true);});
+  addEventListener('storage',function(e){if(e.key==='theme')set(e.newValue==='dark'?'dark':'light');});
+})();
+</script>
+<script src="/fabric.js?v=c85b9df8" defer></script>
+</body>
+</html>
