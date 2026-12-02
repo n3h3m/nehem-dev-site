@@ -5,9 +5,107 @@
   <link rel="self" type="application/atom+xml" href="https://nehem.dev/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://nehem.dev/writing/"/>
   <id>https://nehem.dev/writing/</id>
-  <updated>2026-12-01T00:00:00+10:00</updated>
+  <updated>2026-12-02T00:00:00+10:00</updated>
   <author><name>Nehemiah Jacob</name><uri>https://nehem.dev/</uri></author>
   <icon>https://nehem.dev/favicon-192.png</icon>
+  <entry>
+    <title>The Final Piece Fallacy</title>
+    <link rel="alternate" type="text/html" href="https://nehem.dev/85f742.html"/>
+    <id>https://nehem.dev/85f742.html</id>
+    <published>2026-12-02T00:00:00+10:00</published>
+    <updated>2026-12-02T00:00:00+10:00</updated>
+    <author><name>Nehemiah Jacob</name><uri>https://nehem.dev/</uri></author>
+    <summary>Why the one secret that finally worked for you rarely works for a beginner. A look at tacit knowledge, productive failure, and a name I'm proposing: the final piece fallacy.</summary>
+    <category term="Learning"/><category term="Software Engineering"/><category term="Leadership"/><category term="Personal Growth"/>
+    <content type="html">&lt;p&gt;Take chopsticks.&lt;/p&gt;
+&lt;p&gt;You pick up two sticks and nothing works. The food slides away, the sticks cross, a grain of rice falls on the table with a tiny sound of judgement. You try again. You try a different grip, a different finger, a different angle. You watch someone else do it and copy them and it still doesn't work. This goes on for longer than you'd like to admit.&lt;/p&gt;
+&lt;p&gt;And then, one fine day, it clicks.&lt;/p&gt;
+&lt;p&gt;You find the sweet spot. A specific angle, a specific place to hold the top stick, a small shift in the thumb. Suddenly the food stays put. You've cracked the code.&lt;/p&gt;
+&lt;p&gt;And now you are thrilled. You want to tell everyone. You find a beginner at the next table, and you lean over and say, "Hold it exactly like this."&lt;/p&gt;
+&lt;p&gt;They hold it exactly like that. It doesn't work.&lt;/p&gt;
+&lt;figure class="fig"&gt;&lt;img src="https://nehem.dev/media/85f742/hero.svg" alt="A pencil drawing in two halves. On the left, labelled what you learned, a long winding trail with many dead ends and crossed-out attempts leads to a small star labelled the angle, with a small figure at the start of the trail. On the right, labelled what you hand over, a beginner stands in a bare field with only the star, no trail behind them, and a question mark above their head." width="960" height="600" loading="lazy" decoding="async"&gt;&lt;figcaption&gt;Same angle, very different ground to stand on.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h2&gt;The Moment It Clicked&lt;/h2&gt;
+&lt;p&gt;I keep turning this over, because it's so ordinary that it's easy to miss how strange it is.&lt;/p&gt;
+&lt;p&gt;You didn't lie to the beginner. The angle really is the angle. It really did work for you. You described it accurately, you demonstrated it patiently, and they copied it faithfully.&lt;/p&gt;
+&lt;p&gt;So why doesn't it work for them?&lt;/p&gt;
+&lt;p&gt;Because the angle was never the secret. The angle was the last thing that fell into place. What actually got you there was everything before it: the grips that didn't work, the wrong fingers, the backtracks, the dead ends, the afternoons of dropping things. Your hand quietly learned a hundred small adjustments along the way, and you couldn't have listed them if someone had asked.&lt;/p&gt;
+&lt;p&gt;Then the final one arrived, everything worked at once, and your mind did the natural thing. It credited the last piece.&lt;/p&gt;
+&lt;p&gt;I think this is the heart of it, and I want to say it as plainly as I can. The accumulated failures and dead ends are also part of the code. When you cracked the code, you didn't crack one line of it. You cracked the whole thing, and most of it is written in attempts you've already forgotten.&lt;/p&gt;
+&lt;h2&gt;Ninety-Nine and One&lt;/h2&gt;
+&lt;p&gt;Here's the picture I keep coming back to.&lt;/p&gt;
+&lt;p&gt;Imagine that doing something well needs a hundred small pieces of knowledge. Nobody hands you the list. You pick the pieces up one at a time, mostly by accident, mostly through failing. You pick up the first, the tenth, the fortieth, and none of them seems to change anything. The thing still doesn't work. You're not even sure you're making progress.&lt;/p&gt;
+&lt;p&gt;Then you pick up the ninety-ninth, and nothing. And then the hundredth, and suddenly everything works.&lt;/p&gt;
+&lt;p&gt;Of course you remember the hundredth piece. It's the one that came with the feeling of the lights going on. The other ninety-nine arrived quietly, in the dark, and they've already dissolved into your hands and your instincts. You don't experience them as knowledge any more. They've become the way you are.&lt;/p&gt;
+&lt;p&gt;So when someone asks how you did it, you hand over the hundredth piece. It's the only one you can see.&lt;/p&gt;
+&lt;figure class="fig"&gt;&lt;img src="https://nehem.dev/media/85f742/ninety-nine.svg" alt="A grid of one hundred small squares. Ninety-nine are shaded in light pencil hatching and labelled the pieces you picked up without noticing. One square is picked out in coral and labelled the piece you remember. Below, a beginner's grid of one hundred squares is empty except for a single coral square, labelled what the beginner receives." width="960" height="620" loading="lazy" decoding="async"&gt;&lt;figcaption&gt;The last piece is the only one that feels like a discovery.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;The beginner takes that one piece and sets it down in an empty grid. It's the right piece. It just has nothing to fit into.&lt;/p&gt;
+&lt;p&gt;The last piece was necessary. It wasn't sufficient.&lt;/p&gt;
+&lt;h2&gt;A Name for It&lt;/h2&gt;
+&lt;p&gt;I wanted to know what this is called, and the honest answer is that I don't think it has one name.&lt;/p&gt;
+&lt;p&gt;It sits among several ideas that people have written about for a long time. I'll walk through the ones I found, because each of them explains one corner of it. But none of them quite describes the mistake in the middle, the one where we confuse the last thing that happened with the thing that caused it.&lt;/p&gt;
+&lt;p&gt;So I'm going to propose a name, and I want to be clear that it's only that. It's a name I'm suggesting, not an established term from any textbook.&lt;/p&gt;
+&lt;p&gt;I'm calling it the &lt;strong&gt;final piece fallacy&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;My working definition is this: it's the tendency to mistake the final insight that completed a long learning process for the whole of the knowledge needed to repeat the result.&lt;/p&gt;
+&lt;p&gt;If you prefer a gentler name, you could call it the breakthrough paradox. The paradox is that the person who knows the most about how something is done is often the person most likely to give you the least useful advice about it, and to give it with complete sincerity.&lt;/p&gt;
+&lt;h2&gt;The Ideas Around the Edge&lt;/h2&gt;
+&lt;p&gt;Let me go through the neighbours, because they're good company.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tacit knowledge.&lt;/strong&gt; The philosopher Michael Polanyi wrote that "we can know more than we can tell." That one sentence carries a lot. There's a kind of knowing that lives in the hands, in the ear, in the gut, and it doesn't survive being turned into words. You can tell someone the chopstick angle. You can't tell them what your fingers learned on the way to it.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The curse of knowledge.&lt;/strong&gt; Once you understand something, it gets very hard to remember what it was like not to understand it. There's a well-known experiment where one person taps out the rhythm of a famous song on a table and another person has to guess the song. The tapper hears the whole melody in their head and is convinced it's obvious. The listener hears a stranger knocking on wood. Your expertise quietly edits out the experience of the beginner.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Productive failure.&lt;/strong&gt; This is a research idea associated with the educational researcher Manu Kapur. In broad terms, the finding is that letting people struggle with a problem before they're given the solution, even when they fail, can leave them understanding the solution better when it arrives. The failure isn't wasted time before the learning begins. It's doing some of the learning.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Path dependence.&lt;/strong&gt; Where you end up can depend on the order of the steps you took to get there. Two people can arrive at the same place by different routes and have very different things in their pockets.&lt;/p&gt;
+&lt;figure class="fig"&gt;&lt;img src="https://nehem.dev/media/85f742/four-ideas.svg" alt="Four labelled circles drawn in pencil, each with a short note beneath: tacit knowledge, we know more than we can tell; the curse of knowledge, we forget what not knowing felt like; productive failure, struggle prepares us to understand the answer; path dependence, the route shapes what you carry. Dashed arrows from all four converge on a central coral circle labelled the final piece fallacy, a name I am proposing." width="960" height="640" loading="lazy" decoding="async"&gt;&lt;figcaption&gt;Four established ideas, and the gap between them where the fallacy lives.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Put these four side by side and a pattern appears. Tacit knowledge says you can't fully say what you know. The curse of knowledge says you can't remember not knowing it. Productive failure says the struggle was part of the learning. Path dependence says the route matters.&lt;/p&gt;
+&lt;p&gt;The final piece fallacy is what you get when all four are working at once and you aren't looking. You hand over the final insight, you can't see what it was resting on, you've forgotten the failures that built that foundation, and you think the route doesn't matter.&lt;/p&gt;
+&lt;p&gt;I find that the interesting part isn't that we forget. It's that we get the cause wrong. We aren't merely unable to explain how we succeeded. We confidently explain it the wrong way.&lt;/p&gt;
+&lt;h2&gt;The Fix That Is One Line Long&lt;/h2&gt;
+&lt;p&gt;This is where it stops being about chopsticks for me, because I've spent about eighteen years writing software, and software is the perfect habitat for this fallacy.&lt;/p&gt;
+&lt;p&gt;Think of the hardest bug you've ever tracked down. It might have taken days. You suspected the network, then the cache, then the database. You added logging in the wrong places. You convinced yourself it was a race condition, and it wasn't. You rewrote a function that was fine. You went home annoyed and came back the next morning and finally saw it.&lt;/p&gt;
+&lt;p&gt;And the fix was one line.&lt;/p&gt;
+&lt;p&gt;Now look at the commit. The diff is tiny. A reviewer glances at it and thinks that's obvious. If you wrote the commit message, you probably wrote something short and confident, because the fix, once you know it, really is obvious.&lt;/p&gt;
+&lt;p&gt;What the diff doesn't contain is everything you ruled out. It doesn't show the six theories that were wrong, which is precisely how you learned where the bug wasn't. It doesn't show how your picture of the system changed over those days. That picture, not the one line, is what made the fix possible, and it's what you'll use the next time something similar breaks.&lt;/p&gt;
+&lt;figure class="fig"&gt;&lt;img src="https://nehem.dev/media/85f742/one-line-fix.svg" alt="A pencil drawing of a tiny git diff with a single added line in teal, labelled the fix, next to a long vertical timeline of crossed-out theories in coral: the network, the cache, the database, a race condition, the wrong function, a bad deploy. A small head at the bottom of the timeline has a map forming inside it, labelled what you really gained." width="960" height="660" loading="lazy" decoding="async"&gt;&lt;figcaption&gt;The diff shows the fix. It doesn't show how you found it.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Then a junior engineer hits a similar bug, and you say, "Oh, I've seen that. It's usually X. Check this line."&lt;/p&gt;
+&lt;p&gt;Sometimes it works. Often it doesn't, or it works for the wrong reason and breaks next week. They don't have your map of the system. They don't have a feel for which theories to drop quickly. You gave them a coordinate and no territory.&lt;/p&gt;
+&lt;p&gt;I'd bet I've done this more than once, and with the best of intentions.&lt;/p&gt;
+&lt;h2&gt;Ask a Successful Person for the Secret&lt;/h2&gt;
+&lt;p&gt;The same thing happens at a larger scale, and this is the version that I think matters most.&lt;/p&gt;
+&lt;p&gt;You ask a successful person what their secret is. Sometimes they're being coy, but more often they give you a real answer. Wake up early. Talk to customers. Read a book a week. Never stop shipping. Learn one thing very deeply.&lt;/p&gt;
+&lt;p&gt;And they mean it. They aren't hiding anything. It's the hundredth piece, the one they can see, and they honestly believe it's the secret.&lt;/p&gt;
+&lt;p&gt;The trouble is that one secret on its own can't be applied directly by you, because that final knowledge is not the full knowledge. They think it is. If we're honest, we think it is too, when it's our turn to be asked.&lt;/p&gt;
+&lt;p&gt;What stays invisible is the years of dead ends behind it. The business that didn't work. The job that taught them what they didn't want. The thousand small corrections that now feel like personality. Those aren't included in the answer, because they've stopped feeling like things they learned. They feel like who they are.&lt;/p&gt;
+&lt;p&gt;So the advice is truthful and incomplete at the same time, and the person giving it often has no idea.&lt;/p&gt;
+&lt;p&gt;I don't say this to dismiss anyone's advice. I say it because it changes how I'd like to receive it. When someone tells me their secret, I try to ask a different question: what did you try before that, and what didn't work? The answers to that second question are usually much closer to the real thing.&lt;/p&gt;
+&lt;h2&gt;A Keystone Needs an Arch&lt;/h2&gt;
+&lt;p&gt;There's an image from architecture that I find helpful here.&lt;/p&gt;
+&lt;p&gt;An arch has a keystone, the wedge at the top that locks everything into place. It's the last stone you set. The moment it goes in, the arch holds, and the scaffolding can come away. If you were watching from across the road, you'd say the keystone is what made the arch stand up.&lt;/p&gt;
+&lt;p&gt;But take the keystone to a field with nothing around it and it's just a heavy stone. Its job depends on every stone below it and, during construction, on the wooden scaffolding that held them in place until the end.&lt;/p&gt;
+&lt;p&gt;That scaffolding is the part I find moving. Once the arch stands, it's taken away. Nobody sees it afterwards. The finished structure looks as if it simply stood up.&lt;/p&gt;
+&lt;p&gt;That's exactly what the failures are. They're scaffolding. They held up the learning while it was being built, and then they were removed, and now the finished skill looks effortless and self-supporting.&lt;/p&gt;
+&lt;p&gt;You cannot pass down your failures and your struggles. You can't hand someone your scaffolding. What you can hand them is the keystone, and it will sit in their palm, a heavy stone with nothing to lock.&lt;/p&gt;
+&lt;figure class="fig"&gt;&lt;img src="https://nehem.dev/media/85f742/keystone.svg" alt="A pencil drawing of a stone arch standing on its own, with a coral keystone at the top. To the left, faint dashed lines show the wooden scaffolding that held it up while it was built, labelled the failures, removed once it stood. To the right, an open palm holds a single stone labelled the keystone, with empty ground beneath it, labelled a keystone with nothing to lock." width="960" height="640" loading="lazy" decoding="async"&gt;&lt;figcaption&gt;Take the scaffolding away and the arch looks like it stood up by itself.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;h2&gt;Why They Still Have to Walk It&lt;/h2&gt;
+&lt;p&gt;So does this mean teaching is pointless? That everyone has to relearn everything from scratch, one dropped grain of rice at a time?&lt;/p&gt;
+&lt;p&gt;No, and I'd be careful about taking that conclusion. Good teaching can shorten the journey considerably. A beginner doesn't have to repeat every failure their teacher had. Nobody should have to rediscover the whole of mathematics.&lt;/p&gt;
+&lt;p&gt;But I think the lesson is that a beginner still has to build the capability that makes the advice useful. The advice only works once it has something to attach to. Until then it sits there, true and inert.&lt;/p&gt;
+&lt;p&gt;Which means the real question for a teacher isn't "what's the secret?" It's "what route can I design so this person picks up their own ninety-nine pieces faster?"&lt;/p&gt;
+&lt;p&gt;The best teachers I can think of don't open with the answer. They give you a small problem you can nearly solve. They let you get it wrong in a safe way, and then they show you why. They keep the dead ends, but make them shorter and cheaper. They don't take away the journey. They take away the wasted miles.&lt;/p&gt;
+&lt;figure class="fig"&gt;&lt;img src="https://nehem.dev/media/85f742/short-trail.svg" alt="A pencil drawing of two routes across the same country. The upper route, labelled told the answer, jumps straight to a flag and the traveller falls short in a gap, with a note saying lands on empty ground. The lower route, labelled given a trail, is a short path with a few small dead ends drawn on purpose, each with a little marker saying you will learn something here, and it reaches the flag with the traveller standing firmly." width="960" height="640" loading="lazy" decoding="async"&gt;&lt;figcaption&gt;A good teacher doesn't remove the journey. They remove the wasted miles.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;In engineering, this looks like pairing on a bug instead of dictating the fix. It looks like asking a junior to say what they've ruled out before you jump in. It looks like code review comments that explain the reasoning, not just the verdict, and onboarding that includes the story of why the system is the way it is, along with the diagram of how it works.&lt;/p&gt;
+&lt;h2&gt;The Shortcut Machine&lt;/h2&gt;
+&lt;p&gt;I can't write about this without mentioning AI, because it adds a new twist.&lt;/p&gt;
+&lt;p&gt;Tools like these are astonishingly good at handing you the hundredth piece. You describe a problem and a working answer arrives in seconds. For a lot of tasks, that's wonderful. I use it and I like it.&lt;/p&gt;
+&lt;p&gt;But I suspect there's a risk for anyone early in their craft. If the answer always arrives first, then the failures, the ones that used to build your picture of the system, never happen. You get the keystone every time and you never build the arch.&lt;/p&gt;
+&lt;p&gt;I don't think the answer is to refuse the tools. I think it's to be deliberate about where you let yourself struggle. Try the problem first. Form a guess. Get it wrong. Then ask. The struggle before the answer is what gives the answer somewhere to land, and that's close to what productive failure research is pointing at.&lt;/p&gt;
+&lt;p&gt;And if you're the one in the senior seat, there's a flip side. When you hand someone a generated answer, or a snippet from your own memory, remember what it's resting on in you, and what it isn't resting on in them.&lt;/p&gt;
+&lt;h2&gt;What I'd Like to Remember&lt;/h2&gt;
+&lt;p&gt;If I had to boil this down, I'd say it like this.&lt;/p&gt;
+&lt;p&gt;When I learn something hard, I should remember that the final trick isn't the whole of it. The days that came before were the learning, even when they felt like failure. I shouldn't be embarrassed by them, and I shouldn't pretend they didn't happen when I tell the story.&lt;/p&gt;
+&lt;p&gt;When I teach, I should hold my secret more loosely. It's true, and it's incomplete, and the beginner can't see the part that's missing because I can't see it either. The best thing I can do is slow down and ask what they've tried, and then help them walk a short, honest road.&lt;/p&gt;
+&lt;p&gt;And when someone successful tells me their secret, I'll treat it as a keystone. I'm grateful for it. I'll keep it somewhere safe. And I'll understand that my job now is to go and build the rest of the arch.&lt;/p&gt;
+&lt;p&gt;That's what the person beside you at the table is going through, with their two sticks and their one grain of rice. They don't need the angle yet. They need a few more dropped grains, and someone patient enough to sit with them while they drop them.&lt;/p&gt;
+&lt;p&gt;It took you a long time to crack the code.&lt;/p&gt;
+&lt;p&gt;It's allowed to take them a while too.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>The Paradox of P versus NP</title>
     <link rel="alternate" type="text/html" href="https://nehem.dev/bf8231.html"/>
